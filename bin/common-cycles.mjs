@@ -82,7 +82,7 @@ function cmdCount(values) {
   const tag = (r) => (r.final ? "final" : "NOT FINAL: dates outside verified coverage");
   const days = (n) => `${n} working day${n === 1 ? "" : "s"}`;
   process.stdout.write(`${values.cycle ?? "Range"} ${start} to ${end}${overrides.length ? " (with private overrides)" : ""}\n`);
-  for (const c of countries) process.stdout.write(`  ${c}: ${days(result.countries[c].working)} (${tag(result.countries[c])})\n`);
+  for (const c of Object.keys(result.countries)) process.stdout.write(`  ${c}: ${days(result.countries[c].working)} (${tag(result.countries[c])})\n`);
   process.stdout.write(`  Shared: ${days(result.shared.working)} (${tag(result.shared)})\n`);
 }
 

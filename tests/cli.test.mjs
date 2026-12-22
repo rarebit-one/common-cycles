@@ -46,3 +46,8 @@ test("cli: bad input exits non-zero", () => {
   assert.equal(r.status, 2);
   assert.match(r.stderr, /no cycle 2099-C1/);
 });
+
+test("cli: display each country once after normalizing case", () => {
+  const out = run("count", "--cycle", "2027-C1", "--countries", "SG,sg");
+  assert.equal(out, run("count", "--cycle", "2027-C1", "--countries", "SG"));
+});

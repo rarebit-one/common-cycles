@@ -11,7 +11,7 @@ Calendar files for any calendar app (iCalendar, RFC 5545). Subscribe to the URL,
 - [2027 cycles and free weeks](https://raw.githubusercontent.com/rarebit-one/common-cycles/main/dist/common-cycles-2027.ics) (`dist/common-cycles-2027.ics`)
 - [2027 cycles with SG, VN and CN holidays and makeup workdays](https://raw.githubusercontent.com/rarebit-one/common-cycles/main/dist/common-cycles-2027-with-holidays.ics) (`dist/common-cycles-2027-with-holidays.ics`)
 
-These files are built only from the published files in this repo; private overrides never reach them. Each event has a stable UID, so a re-import updates events instead of duplicating them.
+These files are built only from the published files in this repo; private overrides never reach them. Events have stable IDs. Subscribe for updates where supported. Importing a file twice can create duplicates in some apps.
 
 ## Calendar rule
 
