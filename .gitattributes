@@ -1,0 +1,2 @@
+# The calendars are RFC 5545 files with CRLF line endings; never convert them.
+dist/*.ics -text

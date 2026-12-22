@@ -1,0 +1,875 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//common-cycles//Common Cycles//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Common Cycles 2027 with SG\, VN and CN holidays
+BEGIN:VEVENT
+UID:2027-C1@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cycle 2027-C1
+DESCRIPTION:Q1 six-week cycle\, 2026-12-28 to 2027-02-07
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-01-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:SG: New Year's Day
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-01-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:VN: New Year's Day (Tết Dương lịch)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-01-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CN: New Year's Day (元旦)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-01-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:VN: New Year's Day (Tết Dương lịch)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-01-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:CN: New Year's Day (元旦)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-01-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:VN: New Year's Day (Tết Dương lịch)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-01-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:CN: New Year's Day (元旦)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-01-31-workday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CN: Makeup workday (Spring Festival) (makeup workday)
+DESCRIPTION:Makeup workday in State Council holiday arrangement (mainland C
+ hina). Status: verified.
+CATEGORIES:CN makeup workday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-04-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-02-06-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:SG: Chinese New Year
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-06-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-06-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-02-07-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:SG: Chinese New Year
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-07-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-07-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-Q1-free@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+SUMMARY:Free week 2027 Q1 (Chinese New Year)
+DESCRIPTION:Q1 free week\, 2027-02-08 to 2027-02-14
+CATEGORIES:Free week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-02-08-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:SG: Chinese New Year (observed)
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-08-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-08-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-09-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-09-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-02-10-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:VN: Lunar New Year (Tết Nguyên đán)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-10-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-11-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-12-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-13-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:CN: Spring Festival (春节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-02-14-workday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CN: Makeup workday (Spring Festival) (makeup workday)
+DESCRIPTION:Makeup workday in State Council holiday arrangement (mainland C
+ hina). Status: verified.
+CATEGORIES:CN makeup workday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C2@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270329
+SUMMARY:Cycle 2027-C2
+DESCRIPTION:Q1 six-week cycle\, 2027-02-15 to 2027-03-28
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-03-10-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:SG: Hari Raya Puasa
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-03-26-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:SG: Good Friday
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C3@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270510
+SUMMARY:Cycle 2027-C3
+DESCRIPTION:Q2 six-week cycle\, 2027-03-29 to 2027-05-09
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-04-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:CN: Qingming Festival (清明节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-04-04-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CN: Qingming Festival (清明节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-04-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:CN: Qingming Festival (清明节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-04-16-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:VN: Hung Kings Commemoration (Giỗ Tổ Hùng Vương)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-04-17-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:VN: Hung Kings Commemoration (Giỗ Tổ Hùng Vương)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-04-18-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:VN: Hung Kings Commemoration (Giỗ Tổ Hùng Vương)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-04-30-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:VN: Reunification Day and Labour Day
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-05-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SG: Labour Day
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-05-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:VN: Reunification Day and Labour Day
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:CN: Labour Day (劳动节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-05-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:VN: Reunification Day and Labour Day
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:CN: Labour Day (劳动节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-05-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:VN: Reunification Day and Labour Day
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:CN: Labour Day (劳动节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-04-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:CN: Labour Day (劳动节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:CN: Labour Day (劳动节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-05-08-workday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:CN: Makeup workday (Labour Day) (makeup workday)
+DESCRIPTION:Makeup workday in State Council holiday arrangement (mainland C
+ hina). Status: verified.
+CATEGORIES:CN makeup workday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-Q2-free@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270517
+SUMMARY:Free week 2027 Q2 (Vesak / Hari Raya Haji)
+DESCRIPTION:Q2 free week\, 2027-05-10 to 2027-05-16
+CATEGORIES:Free week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C4@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270628
+SUMMARY:Cycle 2027-C4
+DESCRIPTION:Q2 six-week cycle\, 2027-05-17 to 2027-06-27
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-05-17-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:SG: Hari Raya Haji
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-05-20-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:SG: Vesak Day
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-06-09-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CN: Dragon Boat Festival (端午节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C5@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270809
+SUMMARY:Cycle 2027-C5
+DESCRIPTION:Q3 six-week cycle\, 2027-06-28 to 2027-08-08
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-Q3-free@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270816
+SUMMARY:Free week 2027 Q3 (National Day)
+DESCRIPTION:Q3 free week\, 2027-08-09 to 2027-08-15
+CATEGORIES:Free week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-08-09-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:SG: National Day
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C6@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270927
+SUMMARY:Cycle 2027-C6
+DESCRIPTION:Q3 six-week cycle\, 2027-08-16 to 2027-09-26
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-09-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:VN: National Day (Quốc khánh)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-09-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:VN: National Day (Quốc khánh)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-09-04-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:VN: National Day (Quốc khánh)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-09-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:VN: National Day (Quốc khánh)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-09-15-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:CN: Mid-Autumn Festival (中秋节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-09-26-workday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:CN: Makeup workday (National Day) (makeup workday)
+DESCRIPTION:Makeup workday in State Council holiday arrangement (mainland C
+ hina). Status: verified.
+CATEGORIES:CN makeup workday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C7@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271108
+SUMMARY:Cycle 2027-C7
+DESCRIPTION:Q4 six-week cycle\, 2027-09-27 to 2027-11-07
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-01-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-02-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-03-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-04-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-05-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-06-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-07-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:CN: National Day (国庆节)
+DESCRIPTION:Holiday in State Council holiday arrangement (mainland China). 
+ Status: verified.
+CATEGORIES:CN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-2027-10-09-workday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:CN: Makeup workday (National Day) (makeup workday)
+DESCRIPTION:Makeup workday in State Council holiday arrangement (mainland C
+ hina). Status: verified.
+CATEGORIES:CN makeup workday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-10-28-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:SG: Deepavali
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-C8@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271220
+SUMMARY:Cycle 2027-C8
+DESCRIPTION:Q4 six-week cycle\, 2027-11-08 to 2027-12-19
+CATEGORIES:Cycle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VN-2027-11-24-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:VN: Viet Nam Culture Day (Ngày Văn hóa Việt Nam)
+DESCRIPTION:Holiday in Government office schedule (civil servants and publi
+ c employees). Status: verified.
+CATEGORIES:VN holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-Q4-free@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271227
+SUMMARY:Free week 2027 Q4 (Christmas / year-end)
+DESCRIPTION:Q4 free week\, 2027-12-20 to 2027-12-26
+CATEGORIES:Free week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:SG-2027-12-25-holiday@common-cycles
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:SG: Christmas Day
+DESCRIPTION:Holiday in Gazetted public holidays (Ministry of Manpower). Sta
+ tus: verified.
+CATEGORIES:SG holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 // Offline command-line tool for the published cycle and holiday files. No network, no
 // dependencies.
-import { existsSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
+import { dirname, join, relative } from "node:path";
 import { parseArgs } from "node:util";
 import { COUNTRIES, ROOT, loadOverlays, loadYear, loadCycles } from "../lib/data.mjs";
 import { validateRepo, describe } from "../lib/validate.mjs";
 import { buildIndex, countRange, loadOverrides } from "../lib/count.mjs";
 import { cycleEvents, overlayEvents, toIcs } from "../lib/ics.mjs";
+import { distFiles } from "../lib/dist.mjs";
 
 const USAGE = `Usage: common-cycles <command> [options]
 
@@ -19,6 +20,7 @@ Commands:
   count (--cycle ID | --from D --to D)
         [--countries SG,VN,CN] [--overrides FILE]...
                                    Count working days per country and shared by all.
+  build-dist                       Regenerate the downloadable calendars in dist/.
 
 Private overrides: any *.json or *.yaml file under local/ is read automatically, plus
 each --overrides FILE. local/ is git-ignored; keep private dates there.
@@ -84,6 +86,14 @@ function cmdCount(values) {
   process.stdout.write(`  Shared: ${days(result.shared.working)} (${tag(result.shared)})\n`);
 }
 
+function cmdBuildDist() {
+  for (const { path, content } of distFiles()) {
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, content);
+    process.stdout.write(`wrote ${relative(ROOT, path)}\n`);
+  }
+}
+
 const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
@@ -106,6 +116,7 @@ try {
   else if (command === "validate") cmdValidate();
   else if (command === "export") cmdExport(sub, values);
   else if (command === "count") cmdCount(values);
+  else if (command === "build-dist") cmdBuildDist();
   else fail(`unknown command ${command}\n${USAGE}`);
 } catch (err) {
   fail(err.message);

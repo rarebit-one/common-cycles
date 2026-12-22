@@ -4,6 +4,15 @@ A shared six-week planning calendar, with public-holiday overlays for Singapore,
 
 Every data file is JSON-compatible YAML. It parses as YAML, and also as plain JSON, so you need no YAML library to read it.
 
+## Download
+
+Calendar files for any calendar app (iCalendar, RFC 5545). Subscribe to the URL, or download and import the file:
+
+- [2027 cycles and free weeks](https://raw.githubusercontent.com/rarebit-one/common-cycles/main/dist/common-cycles-2027.ics) (`dist/common-cycles-2027.ics`)
+- [2027 cycles with SG, VN and CN holidays and makeup workdays](https://raw.githubusercontent.com/rarebit-one/common-cycles/main/dist/common-cycles-2027-with-holidays.ics) (`dist/common-cycles-2027-with-holidays.ics`)
+
+These files are built only from the published files in this repo; private overrides never reach them. Each event has a stable UID, so a re-import updates events instead of duplicating them.
+
 ## Calendar rule
 
 - Each year has four consecutive 13-week quarters that start on a Monday. The 2026 year starts on Monday 2025-12-29, and the 2027 year starts on Monday 2026-12-28.
@@ -95,10 +104,13 @@ node bin/common-cycles.mjs count --cycle 2027-C1
 node bin/common-cycles.mjs count --from 2027-02-08 --to 2027-02-14 --countries SG,CN --json
 node bin/common-cycles.mjs export json --year 2027
 node bin/common-cycles.mjs export ics --year 2027 --holidays > common-cycles-2027.ics
+node bin/common-cycles.mjs build-dist
 npm test
 ```
 
 The ICS export holds all-day events with stable UIDs, such as `2027-C1@common-cycles`, so a re-import updates events instead of duplicating them. Pass `--stamp 20270101T000000Z` for output that is identical from run to run.
+
+`build-dist` regenerates `dist/` from the published files with a fixed timestamp, and `npm test` fails if the committed `dist/` files are out of date.
 
 ### Private overrides
 

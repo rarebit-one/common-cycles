@@ -14,6 +14,6 @@ This is a public repository. Write every file, commit message and pull request f
 
 - Work on a branch, and open a pull request. Nothing is pushed directly to `main`.
 - Commits must be signed. Pull requests merge by squash.
-- Run `npm test` before you push. It runs the unit tests, the 2027-C1 benchmark and `validate`.
-- AI-assisted commits carry `Co-Authored-By: Claude <noreply@anthropic.com>`, with no model version.
+- Run `npm test` before you push. It runs the unit tests, the 2027-C1 benchmark and `validate`, and checks that `dist/` is up to date.
+- After changing a cycle file or overlay, run `node bin/common-cycles.mjs build-dist` and commit the regenerated `dist/` files.
 - GitHub Actions must be pinned to a full commit SHA, with the version in a trailing comment.
