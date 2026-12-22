@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -79,6 +79,25 @@ test("cli: plan lists events and deadlines from an explicit file", () => {
     const r = spawnSync(process.execPath, [CLI, "plan", "--file", file, "--from", "2027-03-01", "--to", "2027-03-31"], { encoding: "utf8" });
     assert.equal(r.status, 2);
     assert.match(r.stderr, /id repeats example-fair/);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
+
+test("cli: count still works with planning files in local/", () => {
+  // Run a copy of the tool so the test never touches this checkout's local/.
+  const dir = mkdtempSync(join(tmpdir(), "common-cycles-"));
+  try {
+    const repo = fileURLToPath(new URL("..", import.meta.url));
+    for (const d of ["bin", "lib", "cycles", "holidays"]) cpSync(join(repo, d), join(dir, d), { recursive: true });
+    mkdirSync(join(dir, "local", "planning"), { recursive: true });
+    const planning = JSON.stringify({ version: 1, events: [] });
+    writeFileSync(join(dir, "local", "events.json"), planning);
+    writeFileSync(join(dir, "local", "planning", "events.json"), planning);
+    writeFileSync(join(dir, "local", "closure.json"), JSON.stringify({ overrides: [{ country: "SG", date: "2027-01-04", kind: "off", name: "Closure" }] }));
+    const copy = join(dir, "bin", "common-cycles.mjs");
+    const out = JSON.parse(execFileSync(process.execPath, [copy, "count", "--cycle", "2027-C1", "--countries", "SG", "--json"], { encoding: "utf8" }));
+    assert.equal(out.countries.SG.working, 28);
   } finally {
     rmSync(dir, { recursive: true });
   }

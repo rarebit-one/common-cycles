@@ -26,7 +26,8 @@ Commands:
                                    or have a readiness deadline inside it.
 
 Private overrides: any *.json or *.yaml file under local/ is read automatically, plus
-each --overrides FILE. local/ is git-ignored; keep private dates there.
+each --overrides FILE. Planning files there are skipped. local/ is git-ignored; keep
+private dates there.
 `;
 
 const fail = (message) => {
@@ -34,13 +35,17 @@ const fail = (message) => {
   process.exit(2);
 };
 
+// Planning files may also sit in local/; they are not overrides, so the scan skips them.
+const isPlanningFile = (doc) => doc && typeof doc === "object" && "events" in doc && !("overrides" in doc);
+
 function localOverrideFiles() {
   const dir = join(ROOT, "local");
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
     .filter((f) => /\.(json|yaml)$/.test(f))
     .sort()
-    .map((f) => join(dir, f));
+    .map((f) => join(dir, f))
+    .filter((path) => !isPlanningFile(readJson(path)));
 }
 
 function cmdValidate() {

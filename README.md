@@ -121,11 +121,11 @@ To add your own closures or extra working days, write an overrides file and keep
 { "overrides": [{ "country": "SG", "date": "2027-03-01", "kind": "off", "name": "Office closure" }] }
 ```
 
-`kind` is `off` or `work`. `count` reads every `.json` or `.yaml` file in `local/`, plus any file passed with `--overrides FILE`. Git ignores `local/` and `*.local.json` / `*.local.yaml` files, so private dates stay out of commits. An override changes the count for its date, but cannot make a count final.
+`kind` is `off` or `work`. `count` reads every `.json` or `.yaml` overrides file in `local/` (planning files are skipped), plus any file passed with `--overrides FILE`. Git ignores `local/` and `*.local.json` / `*.local.yaml` files, so private dates stay out of commits. An override changes the count for its date, but cannot make a count final.
 
 ## Planning overlays
 
-A planning overlay is a separate, optional file of dated events, each with readiness lead times. This repo publishes no events: keep your files in `local/planning/`, which git ignores, so they stay out of commits. Do not put them directly in `local/`, because `count` reads every file there as an overrides file. `validate`, `export`, `count` and `build-dist` never read planning files.
+A planning overlay is a separate, optional file of dated events, each with readiness lead times. This repo publishes no events: keep your files in `local/`, for example `local/planning/`, which git ignores, so they stay out of commits. `validate`, `export`, `count` and `build-dist` never read planning files; when `count` scans `local/` for overrides, it skips them.
 
 ```json
 {
