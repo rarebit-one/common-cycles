@@ -12,4 +12,4 @@ jobs:
   pin-check:
     permissions:
       contents: read
-    uses: rarebit-one/.github/.github/workflows/pin-check.yml@main
+    uses: rarebit-one/.github/.github/workflows/pin-check.yml@cfcedf45bf43d60ba0f0e46db74064a9f995bb86 # main 2026-12-22
