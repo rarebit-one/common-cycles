@@ -1,0 +1,27 @@
+{
+  "country": "VN",
+  "year": 2026,
+  "status": "verified",
+  "scope": "Government office schedule (civil servants and public employees)",
+  "coverage": { "start": "2026-12-28", "end": "2026-12-31" },
+  "sources": [
+    {
+      "url": "https://baochinhphu.vn/pho-thu-tuong-quyet-dinh-phuong-an-nghi-ngay-van-hoa-tet-am-lich-quoc-khanh-10226100217552059.htm",
+      "title": "Phó Thủ tướng quyết định phương án nghỉ Ngày Văn hóa, Tết Âm lịch, Quốc khánh",
+      "publisher": "Báo Chính phủ (Government newspaper)",
+      "published": "2026-10-02"
+    },
+    {
+      "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+      "title": "Lịch nghỉ Tết, nghỉ lễ 2027",
+      "publisher": "Government of Viet Nam online portal (Xây dựng chính sách, pháp luật)",
+      "published": "2026-11-15"
+    }
+  ],
+  "holidays": [],
+  "workdays": [],
+  "notes": [
+    "This overlay covers only 2026-12-28 to 2026-12-31, the part of 2026 that falls in 2027-C1. The last 2026 office holiday is Viet Nam Culture Day on 2026-11-24, with no swapped workday. The 2027 New Year's Day break starts on 2027-01-01. Earlier 2026 dates are out of scope here.",
+    "This overlay follows the published schedule for government offices. Employers outside that scope can choose different days."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "country": "SG",
+  "year": 2027,
+  "status": "verified",
+  "scope": "Gazetted public holidays (Ministry of Manpower)",
+  "coverage": { "start": "2027-01-01", "end": "2027-12-31" },
+  "sources": [
+    {
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027",
+      "title": "Public Holidays for 2027",
+      "publisher": "Ministry of Manpower, Singapore",
+      "published": "2026-06-18"
+    }
+  ],
+  "holidays": [
+    { "date": "2027-01-01", "name": "New Year's Day" },
+    { "date": "2027-02-06", "name": "Chinese New Year" },
+    { "date": "2027-02-07", "name": "Chinese New Year" },
+    { "date": "2027-02-08", "name": "Chinese New Year (observed)" },
+    { "date": "2027-03-10", "name": "Hari Raya Puasa" },
+    { "date": "2027-03-26", "name": "Good Friday" },
+    { "date": "2027-05-01", "name": "Labour Day" },
+    { "date": "2027-05-17", "name": "Hari Raya Haji" },
+    { "date": "2027-05-20", "name": "Vesak Day" },
+    { "date": "2027-08-09", "name": "National Day" },
+    { "date": "2027-10-28", "name": "Deepavali" },
+    { "date": "2027-12-25", "name": "Christmas Day" }
+  ],
+  "workdays": [],
+  "notes": [
+    "2027-02-08 is the Monday holiday given because Chinese New Year falls on a Sunday.",
+    "Singapore publishes no makeup workdays. Holidays that fall on a Saturday are listed as published; whether an employee gets a day off in lieu depends on the employment terms."
+  ]
+}

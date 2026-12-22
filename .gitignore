@@ -1,0 +1,6 @@
+node_modules/
+.worktrees/
+# Private overrides stay local and are never committed.
+local/
+*.local.yaml
+*.local.json
