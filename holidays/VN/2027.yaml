@@ -1,0 +1,51 @@
+{
+  "country": "VN",
+  "year": 2027,
+  "status": "verified",
+  "scope": "Government office schedule (civil servants and public employees)",
+  "coverage": { "start": "2027-01-01", "end": "2027-12-31" },
+  "sources": [
+    {
+      "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+      "title": "Lịch nghỉ Tết, nghỉ lễ 2027",
+      "publisher": "Government of Viet Nam online portal (Xây dựng chính sách, pháp luật)",
+      "published": "2026-11-15"
+    },
+    {
+      "url": "https://baochinhphu.vn/pho-thu-tuong-quyet-dinh-phuong-an-nghi-ngay-van-hoa-tet-am-lich-quoc-khanh-10226100217552059.htm",
+      "title": "Phó Thủ tướng quyết định phương án nghỉ Ngày Văn hóa, Tết Âm lịch, Quốc khánh",
+      "publisher": "Báo Chính phủ (Government newspaper)",
+      "published": "2026-10-02"
+    }
+  ],
+  "holidays": [
+    { "date": "2027-01-01", "name": "New Year's Day (Tết Dương lịch)" },
+    { "date": "2027-01-02", "name": "New Year's Day (Tết Dương lịch)" },
+    { "date": "2027-01-03", "name": "New Year's Day (Tết Dương lịch)" },
+    { "date": "2027-02-04", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-05", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-06", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-07", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-08", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-09", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-02-10", "name": "Lunar New Year (Tết Nguyên đán)" },
+    { "date": "2027-04-16", "name": "Hung Kings Commemoration (Giỗ Tổ Hùng Vương)" },
+    { "date": "2027-04-17", "name": "Hung Kings Commemoration (Giỗ Tổ Hùng Vương)" },
+    { "date": "2027-04-18", "name": "Hung Kings Commemoration (Giỗ Tổ Hùng Vương)" },
+    { "date": "2027-04-30", "name": "Reunification Day and Labour Day" },
+    { "date": "2027-05-01", "name": "Reunification Day and Labour Day" },
+    { "date": "2027-05-02", "name": "Reunification Day and Labour Day" },
+    { "date": "2027-05-03", "name": "Reunification Day and Labour Day" },
+    { "date": "2027-09-02", "name": "National Day (Quốc khánh)" },
+    { "date": "2027-09-03", "name": "National Day (Quốc khánh)" },
+    { "date": "2027-09-04", "name": "National Day (Quốc khánh)" },
+    { "date": "2027-09-05", "name": "National Day (Quốc khánh)" },
+    { "date": "2027-11-24", "name": "Viet Nam Culture Day (Ngày Văn hóa Việt Nam)" }
+  ],
+  "workdays": [],
+  "notes": [
+    "This overlay follows the published schedule for government offices. Employers outside that scope can choose different days.",
+    "Each listed holiday is a published day off, including weekend days inside a break. The published schedule has six breaks, totalling 22 days, and no makeup workdays.",
+    "This overlay lists only dates in the published schedule. It does not interpret statute changes that the schedule does not date."
+  ]
+}

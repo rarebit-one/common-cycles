@@ -1,0 +1,20 @@
+{
+  "country": "SG",
+  "year": 2026,
+  "status": "verified",
+  "scope": "Gazetted public holidays (Ministry of Manpower)",
+  "coverage": { "start": "2026-12-28", "end": "2026-12-31" },
+  "sources": [
+    {
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+      "title": "Public Holidays for 2026",
+      "publisher": "Ministry of Manpower, Singapore",
+      "published": "2025-06-16"
+    }
+  ],
+  "holidays": [],
+  "workdays": [],
+  "notes": [
+    "This overlay covers only 2026-12-28 to 2026-12-31, the part of 2026 that falls in 2027-C1. The published list has no holiday in that window. Earlier 2026 dates are out of scope here."
+  ]
+}

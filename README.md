@@ -58,8 +58,61 @@ Every data file is JSON-compatible YAML. It parses as YAML, and also as plain JS
 | Overlay | Status | Coverage |
 | --- | --- | --- |
 | `holidays/SG/2027.yaml` | verified | 2027-01-01 to 2027-12-31 |
+| `holidays/VN/2027.yaml` | verified | 2027-01-01 to 2027-12-31 |
+| `holidays/CN/2027.yaml` | verified | 2027-01-01 to 2027-12-31 |
+| `holidays/SG/2026.yaml` | verified | 2026-12-28 to 2026-12-31 |
+| `holidays/VN/2026.yaml` | verified | 2026-12-28 to 2026-12-31 |
+| `holidays/CN/2026.yaml` | verified | 2026-12-28 to 2026-12-31 |
 
-More overlays are coming: VN and CN for 2027, and the window from 2026-12-28 to 2026-12-31 that the first 2027 cycle needs. The CLI, the schemas, and the JSON and ICS exports will follow too.
+The 2026 overlays cover only the days of 2026 that fall in 2027-C1. Counts for earlier 2026 cycles therefore report as not final.
+
+JSON Schemas for both file types are in `schemas/`. `common-cycles validate` also checks the rules a schema cannot express: the calendar rule, sorted and unique dates, dates inside coverage, and makeup workdays that fall on weekends.
+
+## Working days
+
+A date is a working day for a country when it is a weekday and not a holiday, or when it is a listed makeup workday. A shared working day is one that every selected country works. For example, a mainland China makeup Sunday is a working day in CN but not a shared one.
+
+A count is final only when every date in the range falls inside the coverage of a `verified` overlay. Otherwise the CLI prints `NOT FINAL`, and the JSON output sets `"final": false` and lists the uncovered dates.
+
+For reference, 2027-C1 (2026-12-28 to 2027-02-07) has 30 weekdays:
+
+| | Working days | Days off on weekdays | Makeup workdays |
+| --- | --- | --- | --- |
+| SG | 29 | Jan 1 | none |
+| VN | 27 | Jan 1, Feb 4, Feb 5 | none |
+| CN | 29 | Jan 1, Feb 5 | Sun Jan 31 |
+| Shared | 27 | | |
+
+The free week from 2027-02-08 to 2027-02-14 has no shared working day.
+
+## Command-line tool
+
+The tool needs Node.js 20 or later and has no dependencies. It works offline.
+
+```sh
+node bin/common-cycles.mjs validate
+node bin/common-cycles.mjs count --cycle 2027-C1
+node bin/common-cycles.mjs count --from 2027-02-08 --to 2027-02-14 --countries SG,CN --json
+node bin/common-cycles.mjs export json --year 2027
+node bin/common-cycles.mjs export ics --year 2027 --holidays > common-cycles-2027.ics
+npm test
+```
+
+The ICS export holds all-day events with stable UIDs, such as `2027-C1@common-cycles`, so a re-import updates events instead of duplicating them. Pass `--stamp 20270101T000000Z` for output that is identical from run to run.
+
+### Private overrides
+
+To add your own closures or extra working days, write an overrides file and keep it private:
+
+```json
+{ "overrides": [{ "country": "SG", "date": "2027-03-01", "kind": "off", "name": "Office closure" }] }
+```
+
+`kind` is `off` or `work`. `count` reads every `.json` or `.yaml` file in `local/`, plus any file passed with `--overrides FILE`. Git ignores `local/` and `*.local.json` / `*.local.yaml` files, so private dates stay out of commits. An override changes the count for its date, but cannot make a count final.
+
+## Contributing
+
+To add or correct an overlay, cite an official public source in `sources`, set `coverage` to exactly the range that source settles, and run `npm test`. Do not add a date the source does not state. See [AGENTS.md](AGENTS.md).
 
 ## License
 

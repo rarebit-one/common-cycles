@@ -1,0 +1,26 @@
+{
+  "country": "CN",
+  "year": 2026,
+  "status": "verified",
+  "scope": "State Council holiday arrangement (mainland China)",
+  "coverage": { "start": "2026-12-28", "end": "2026-12-31" },
+  "sources": [
+    {
+      "url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm",
+      "title": "国务院办公厅关于2026年部分节假日安排的通知 (国办发明电〔2025〕7号)",
+      "publisher": "General Office of the State Council",
+      "published": "2025-11-04"
+    },
+    {
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+      "title": "国务院办公厅关于2027年部分节假日安排的通知 (国办发明电〔2026〕10号)",
+      "publisher": "General Office of the State Council",
+      "published": "2026-11-05"
+    }
+  ],
+  "holidays": [],
+  "workdays": [],
+  "notes": [
+    "This overlay covers only 2026-12-28 to 2026-12-31, the part of 2026 that falls in 2027-C1. Neither arrangement puts a holiday or makeup workday in that window. The 2027 New Year's Day break starts on 2027-01-01. Earlier 2026 dates are out of scope here."
+  ]
+}

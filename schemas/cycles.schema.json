@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/rarebit-one/common-cycles/schemas/cycles.schema.json",
+  "title": "Common Cycles year file",
+  "description": "One year of the shared six-week calendar: cycles/{year}.yaml. The calendar rule (13-week quarters from a Monday, free week placement) is checked by `common-cycles validate`, not by this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["year", "timezone", "quarters", "cycles", "free_weeks"],
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" },
+    "quarter": { "enum": ["Q1", "Q2", "Q3", "Q4"] },
+    "range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end"],
+      "properties": { "start": { "$ref": "#/$defs/date" }, "end": { "$ref": "#/$defs/date" } }
+    }
+  },
+  "properties": {
+    "year": { "type": "integer", "minimum": 2000, "maximum": 2999 },
+    "timezone": { "const": "Asia/Singapore" },
+    "quarters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["Q1", "Q2", "Q3", "Q4"],
+      "properties": {
+        "Q1": { "$ref": "#/$defs/range" },
+        "Q2": { "$ref": "#/$defs/range" },
+        "Q3": { "$ref": "#/$defs/range" },
+        "Q4": { "$ref": "#/$defs/range" }
+      }
+    },
+    "cycles": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "quarter", "start", "end"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^\\d{4}-C[1-8]$" },
+          "quarter": { "$ref": "#/$defs/quarter" },
+          "start": { "$ref": "#/$defs/date" },
+          "end": { "$ref": "#/$defs/date" }
+        }
+      }
+    },
+    "free_weeks": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["quarter", "start", "end", "anchor"],
+        "properties": {
+          "quarter": { "$ref": "#/$defs/quarter" },
+          "start": { "$ref": "#/$defs/date" },
+          "end": { "$ref": "#/$defs/date" },
+          "anchor": { "enum": ["Chinese New Year", "Vesak / Hari Raya Haji", "National Day", "Christmas / year-end"] }
+        }
+      }
+    }
+  }
+}

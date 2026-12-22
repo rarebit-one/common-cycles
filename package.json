@@ -1,0 +1,14 @@
+{
+  "name": "common-cycles",
+  "version": "0.1.0",
+  "description": "A shared six-week cycle calendar with holiday overlays for Singapore, Viet Nam and mainland China.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": { "common-cycles": "bin/common-cycles.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node bin/common-cycles.mjs validate"
+  }
+}
