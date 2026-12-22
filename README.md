@@ -105,7 +105,7 @@ node bin/common-cycles.mjs count --from 2027-02-08 --to 2027-02-14 --countries S
 node bin/common-cycles.mjs export json --year 2027
 node bin/common-cycles.mjs export ics --year 2027 --holidays > common-cycles-2027.ics
 node bin/common-cycles.mjs build-dist
-node bin/common-cycles.mjs plan --file local/events.json --from 2027-02-01 --to 2027-02-28
+node bin/common-cycles.mjs plan --file local/planning/events.json --from 2027-02-01 --to 2027-02-28
 npm test
 ```
 
@@ -125,7 +125,7 @@ To add your own closures or extra working days, write an overrides file and keep
 
 ## Planning overlays
 
-A planning overlay is a separate, optional file of dated events, each with readiness lead times. This repo publishes no events: keep your files in `local/` or name them `*.local.json`, so they stay out of commits. `validate`, `export`, `count` and `build-dist` never read them.
+A planning overlay is a separate, optional file of dated events, each with readiness lead times. This repo publishes no events: keep your files in `local/planning/`, which git ignores, so they stay out of commits. Do not put them directly in `local/`, because `count` reads every file there as an overrides file. `validate`, `export`, `count` and `build-dist` never read planning files.
 
 ```json
 {
@@ -172,7 +172,7 @@ const plan = planRange(doc, "2027-02-01", "2027-02-28");
 From the command line:
 
 ```sh
-node bin/common-cycles.mjs plan --file local/events.json --from 2027-02-01 --to 2027-02-28 [--json]
+node bin/common-cycles.mjs plan --file local/planning/events.json --from 2027-02-01 --to 2027-02-28 [--json]
 ```
 
 ## Contributing
