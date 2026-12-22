@@ -51,3 +51,35 @@ test("cli: display each country once after normalizing case", () => {
   const out = run("count", "--cycle", "2027-C1", "--countries", "SG,sg");
   assert.equal(out, run("count", "--cycle", "2027-C1", "--countries", "SG"));
 });
+
+test("cli: plan lists events and deadlines from an explicit file", () => {
+  const dir = mkdtempSync(join(tmpdir(), "common-cycles-"));
+  try {
+    const file = join(dir, "events.json");
+    const event = {
+      id: "example-fair",
+      name: "Example Trade Fair",
+      type: "fair",
+      source_markets: ["IN"],
+      destinations: ["SG"],
+      window: { start: "2027-03-10", end: "2027-03-12" },
+      confidence: "hypothesis",
+      sources: [],
+      readiness: [{ team: "ops", action: "Confirm staffing", lead_days: 30 }],
+      notes: "",
+      recurrence: "once",
+    };
+    writeFileSync(file, JSON.stringify({ version: 1, events: [event] }));
+    const out = run("plan", "--file", file, "--from", "2027-02-01", "--to", "2027-02-28");
+    assert.match(out, /2027-03-10 to 2027-03-12 Example Trade Fair \(hypothesis, outside range\)/);
+    assert.match(out, /2027-02-08 ops: Confirm staffing \(30 days before\)/);
+    const json = JSON.parse(run("plan", "--file", file, "--from", "2027-03-01", "--to", "2027-03-31", "--json"));
+    assert.equal(json[0].overlaps, true);
+    writeFileSync(file, JSON.stringify({ version: 1, events: [event, event] }));
+    const r = spawnSync(process.execPath, [CLI, "plan", "--file", file, "--from", "2027-03-01", "--to", "2027-03-31"], { encoding: "utf8" });
+    assert.equal(r.status, 2);
+    assert.match(r.stderr, /id repeats example-fair/);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
