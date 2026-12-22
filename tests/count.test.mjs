@@ -69,3 +69,16 @@ test("override validation", () => {
   });
   assert.equal(bad.length, 5);
 });
+
+test("Vietnam observes 27 July from 2027, reducing C5 overlap by one day", () => {
+  const result = countRange(index, "2027-07-27", "2027-07-27");
+  assert.equal(result.countries.VN.working, 0);
+  assert.equal(result.shared.final, true);
+  assert.equal(countRange(index, "2027-06-28", "2027-08-08").shared.working, 29);
+});
+
+test("repeated countries count once and the selection cannot be empty", () => {
+  const day = "2027-03-01";
+  assert.deepEqual(countRange(index, day, day, ["SG", "SG"]), countRange(index, day, day, ["SG"]));
+  assert.throws(() => countRange(index, day, day, []), /at least one/);
+});
