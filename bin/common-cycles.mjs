@@ -4,11 +4,12 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { parseArgs } from "node:util";
-import { COUNTRIES, ROOT, loadOverlays, loadYear, loadCycles } from "../lib/data.mjs";
+import { COUNTRIES, ROOT, loadOverlays, loadYear, loadCycles, readJson } from "../lib/data.mjs";
 import { validateRepo, describe } from "../lib/validate.mjs";
 import { buildIndex, countRange, loadOverrides } from "../lib/count.mjs";
 import { cycleEvents, overlayEvents, toIcs } from "../lib/ics.mjs";
 import { distFiles } from "../lib/dist.mjs";
+import { planRange, validatePlanning } from "../lib/planning.mjs";
 
 const USAGE = `Usage: common-cycles <command> [options]
 
@@ -21,9 +22,12 @@ Commands:
         [--countries SG,VN,CN] [--overrides FILE]...
                                    Count working days per country and shared by all.
   build-dist                       Regenerate the downloadable calendars in dist/.
+  plan --file F --from D --to D    List events in planning file F that overlap the range
+                                   or have a readiness deadline inside it.
 
 Private overrides: any *.json or *.yaml file under local/ is read automatically, plus
-each --overrides FILE. local/ is git-ignored; keep private dates there.
+each --overrides FILE. Planning files there are skipped. local/ is git-ignored; keep
+private dates there.
 `;
 
 const fail = (message) => {
@@ -31,13 +35,17 @@ const fail = (message) => {
   process.exit(2);
 };
 
+// Planning files may also sit in local/; they are not overrides, so the scan skips them.
+const isPlanningFile = (doc) => doc && typeof doc === "object" && "events" in doc && !("overrides" in doc);
+
 function localOverrideFiles() {
   const dir = join(ROOT, "local");
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
     .filter((f) => /\.(json|yaml)$/.test(f))
     .sort()
-    .map((f) => join(dir, f));
+    .map((f) => join(dir, f))
+    .filter((path) => !isPlanningFile(readJson(path)));
 }
 
 function cmdValidate() {
@@ -86,6 +94,19 @@ function cmdCount(values) {
   process.stdout.write(`  Shared: ${days(result.shared.working)} (${tag(result.shared)})\n`);
 }
 
+function cmdPlan(values) {
+  if (!values.file || !values.from || !values.to) fail("plan needs --file, --from and --to");
+  const doc = readJson(values.file);
+  const errs = validatePlanning(doc);
+  if (errs.length) fail(`${values.file}: ${errs.join("; ")}`);
+  const plan = planRange(doc, values.from, values.to);
+  if (values.json) return process.stdout.write(`${JSON.stringify(plan, null, 2)}\n`);
+  for (const r of plan) {
+    process.stdout.write(`${r.start} to ${r.end} ${r.event.name} (${r.event.confidence}${r.overlaps ? "" : ", outside range"})\n`);
+    for (const m of r.milestones) process.stdout.write(`  ${m.due} ${m.team}: ${m.action} (${m.lead_days} days before)\n`);
+  }
+}
+
 function cmdBuildDist() {
   for (const { path, content } of distFiles()) {
     mkdirSync(dirname(path), { recursive: true });
@@ -105,6 +126,7 @@ const { values, positionals } = parseArgs({
     to: { type: "string" },
     countries: { type: "string" },
     overrides: { type: "string", multiple: true },
+    file: { type: "string" },
     json: { type: "boolean" },
     help: { type: "boolean", short: "h" },
   },
@@ -117,6 +139,7 @@ try {
   else if (command === "export") cmdExport(sub, values);
   else if (command === "count") cmdCount(values);
   else if (command === "build-dist") cmdBuildDist();
+  else if (command === "plan") cmdPlan(values);
   else fail(`unknown command ${command}\n${USAGE}`);
 } catch (err) {
   fail(err.message);

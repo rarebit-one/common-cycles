@@ -105,6 +105,7 @@ node bin/common-cycles.mjs count --from 2027-02-08 --to 2027-02-14 --countries S
 node bin/common-cycles.mjs export json --year 2027
 node bin/common-cycles.mjs export ics --year 2027 --holidays > common-cycles-2027.ics
 node bin/common-cycles.mjs build-dist
+node bin/common-cycles.mjs plan --file local/planning/events.json --from 2027-02-01 --to 2027-02-28
 npm test
 ```
 
@@ -120,7 +121,59 @@ To add your own closures or extra working days, write an overrides file and keep
 { "overrides": [{ "country": "SG", "date": "2027-03-01", "kind": "off", "name": "Office closure" }] }
 ```
 
-`kind` is `off` or `work`. `count` reads every `.json` or `.yaml` file in `local/`, plus any file passed with `--overrides FILE`. Git ignores `local/` and `*.local.json` / `*.local.yaml` files, so private dates stay out of commits. An override changes the count for its date, but cannot make a count final.
+`kind` is `off` or `work`. `count` reads every `.json` or `.yaml` overrides file in `local/` (planning files are skipped), plus any file passed with `--overrides FILE`. Git ignores `local/` and `*.local.json` / `*.local.yaml` files, so private dates stay out of commits. An override changes the count for its date, but cannot make a count final.
+
+## Planning overlays
+
+A planning overlay is a separate, optional file of dated events, each with readiness lead times. This repo publishes no events: keep your files in `local/`, for example `local/planning/`, which git ignores, so they stay out of commits. `validate`, `export`, `count` and `build-dist` never read planning files; when `count` scans `local/` for overrides, it skips them.
+
+```json
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "example-fair",
+      "name": "Example Trade Fair",
+      "type": "fair",
+      "source_markets": ["IN"],
+      "destinations": ["SG"],
+      "window": { "start": "2027-03-10", "end": "2027-03-12" },
+      "confidence": "supported",
+      "sources": [{ "url": "https://example.com/fair", "title": "Example fair dates", "checked": "2026-12-01" }],
+      "readiness": [
+        { "team": "ops", "action": "Confirm staffing", "lead_days": 30 },
+        { "team": "marketing", "action": "Publish campaign", "lead_days": 14 }
+      ],
+      "notes": "",
+      "recurrence": "once"
+    }
+  ]
+}
+```
+
+- `window` dates are ISO civil dates, and both ends are inclusive.
+- A milestone is due `lead_days` calendar days before the occurrence starts. Weekends and holidays are not skipped. Here, staffing is due 2027-02-08 and the campaign 2027-02-24.
+- `confidence` is `hypothesis`, `supported` or `confirmed`. `source_markets` and `destinations` hold two-letter codes.
+- `recurrence` is `once` or `annual`. An `annual` event repeats on the same month and day each year from the year of its `window`. A window that crosses New Year keeps its length. It cannot start or end on 29 February. Holidays whose date moves from year to year are never extrapolated; list each year as its own `once` event.
+
+The schema is `schemas/planning.schema.json`. `lib/planning.mjs` stands alone, with no imports, so you can copy it into another project:
+
+```js
+import { planRange, validatePlanning } from "./lib/planning.mjs";
+
+const errors = validatePlanning(doc); // [] when valid
+const plan = planRange(doc, "2027-02-01", "2027-02-28");
+// [{ event, start: "2027-03-10", end: "2027-03-12", overlaps: false,
+//    milestones: [{ team: "ops", action: "Confirm staffing", lead_days: 30, due: "2027-02-08" }, ...] }]
+```
+
+`planRange` returns every occurrence that overlaps the range, or that has a milestone due inside it, sorted by start date. A later event with an earlier deadline is therefore included, with `overlaps: false`. Each result lists all of its milestones. `planRange` throws on an invalid document.
+
+From the command line:
+
+```sh
+node bin/common-cycles.mjs plan --file local/planning/events.json --from 2027-02-01 --to 2027-02-28 [--json]
+```
 
 ## Contributing
 
